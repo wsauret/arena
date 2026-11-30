@@ -1,0 +1,14 @@
+submissions/flywheel-0.1.4-deepseek-flash.md
+  h_4b47e9e4a8b456 12-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "50c8d15ed6fb842f764e1a339fba5b6154988f92",
+  "prompts": {},
+  "humans": {
+    "h_4b47e9e4a8b456": {
+      "author": "Wesley Sauret <w.sauret@gmail.com>"
+    }
+  }
+}
